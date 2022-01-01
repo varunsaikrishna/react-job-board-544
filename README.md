@@ -1,1 +1,1 @@
-feat: initial commit\n
+feat: initial commit\nfeat: initial commit\n
