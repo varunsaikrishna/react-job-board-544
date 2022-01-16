@@ -1,1 +1,1 @@
-feat: initial commit\nfeat: initial commit\nfix: typo in documentation\nrefactor: extract validation logic into utils\n
+feat: initial commit\nfeat: initial commit\nfix: typo in documentation\nrefactor: extract validation logic into utils\ndocs: update README with setup instructions\n
